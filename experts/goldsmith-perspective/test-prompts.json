@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "prompt": "我在团队会议上总是忍不住打断别人，然后说'但是'来反驳他们的观点。我知道这样不好，但似乎控制不住。我该怎么改变？",
+    "expected": "应识别为习惯#5(以No/But开头)和习惯#3(做评判)，给出Feedforward方案和Active Question设计"
+  },
+  {
+    "id": 2,
+    "prompt": "作为新上任的部门总监，我发现自己以前做销售时的雷厉风行现在反而让下属害怕。我该怎么调整？",
+    "expected": "应应用What Got You Here Won't Get You There框架，诊断成功陷阱，设计利益相关者跟进计划"
+  },
+  {
+    "id": 3,
+    "prompt": "我想给团队引入feedforward机制，怎么操作？",
+    "expected": "应给出具体的feedforward操作步骤、话术模板、常见注意事项"
+  }
+]

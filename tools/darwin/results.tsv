@@ -1,0 +1,226 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-04-15T19:10	-	altman-skill	-	75	baseline	-	初始评估	dry_run
+2026-04-15T19:12	-	altman-skill	75	79	keep	检查点+边界+frontmatter	补充触发词、fallback路径、复杂问题确认	dry_run
+2026-04-15T19:15	-	ariely-skill	-	56	baseline	-	初始评估	dry_run
+2026-04-15T19:20	-	ariely-skill	56	75	keep	工作流+示例+来源	补3步工作流、2个示例对话、7个参考源	dry_run
+2026-04-15T19:26	-	bezos-skill	-	64.7	baseline	-	初始评估	dry_run
+2026-04-15T19:28	-	bezos-skill	64.7	72	keep	检查点设计	补5步主流程、6类问题分类、适用性检查、长度控制、结尾确认	dry_run
+2026-04-15T19:30	-	bezos-skill	72	73.6	keep	Frontmatter质量	补充中英文触发词到description	dry_run
+2026-04-15T19:32	-	bezos-skill	73.6	75.1	stop	边界条件	补框架冲突优先级+非典型问题处理、改进<3分停止	dry_run
+2026-04-15T19:27	-	bogle-skill	-	58.2	baseline	-	初始评估：检查点3分最低、工作流和边界各5分	dry_run
+2026-04-15T19:29	-	bogle-skill	58.2	61.7	keep	检查点设计	补CP1-CP4四个检查点（标的建议/非美市场/哲学冲突/专业领域），3→8分	dry_run
+2026-04-15T19:31	-	bogle-skill	61.7	66.2	keep	工作流清晰度	补5步标准工作流（识别→检查点→选框架→构建回复→风格校验），5→8分	dry_run
+2026-04-15T19:33	-	bogle-skill	66.2	69.2	keep	边界条件覆盖	补4个边界场景（超出范畴/信息不足/大师对比/极端市场），5→8分	dry_run
+2026-04-15T19:35	-	bogle-skill	69.2	70.7	stop	资源整合度	补参考资源表格+核心著作列表+description触发词，4→7分、改进1.5<3停止	dry_run
+2026-04-15T20:00	-	dalio-skill	-	60	baseline	-	初始评估：检查点2分最低、边界4分、工作流5分	dry_run
+2026-04-15T20:02	-	dalio-skill	60	63.5	keep	检查点设计	补CP1-CP4（场景分类/投资警示/复杂问题分步/长度控制），2→7分	dry_run
+2026-04-15T20:05	-	dalio-skill	63.5	66.5	keep	边界条件覆盖	补超出范畴/信息不足/框架冲突/核心注意事项，4→7分	dry_run
+2026-04-15T20:08	-	dalio-skill	66.5	71	keep	工作流清晰度	补5步标准工作流（识别场景→选框架→分析→输出→风格校验），5→8分	dry_run
+2026-04-15T20:10	-	dalio-skill	71	72.8	stop	资源整合度+Frontmatter	补references引用路径+description触发词、改进1.8<3停止	dry_run
+2026-04-15	-	buffett-perspective	-	67.3	baseline	-	初始评估：检查点3分最低、工作流4分		dry_run
+2026-04-15	-	buffett-perspective	67.3	70.8	keep	检查点设计	补CP1-CP5五个检查点（标的建议/能力圈外/多角色对比/输出长度/争议话题），3→8分	dry_run
+2026-04-15	-	buffett-perspective	70.8	76.8	keep	工作流清晰度	补5步工作流（分类→检查点→匹配模型→构建响应→风格校验），4→8分	dry_run
+2026-04-15	-	buffett-perspective	76.8	79.8	keep	边界条件覆盖	补7个边界场景表格（标的推荐/跨领域/信息不足/多角色对比/模型矛盾/市场预测/非美市场），6→9分	dry_run
+2026-04-15	-	buffett-perspective	79.8	84.8	keep	实测表现	补3个响应示例（投资决策/思维框架/能力圈外），7→9分	dry_run
+2026-04-15	-	buffett-perspective	84.8	86.3	stop	指令具体性	补8条启发式各增加"不适用"条件，8→9分、改进1.5<3停止	dry_run
+2026-04-15	-	dawkins-skill	-	56.8	baseline	-	初始评估：检查点2分最低、工作流3分、边界5分、资源4分	dry_run
+2026-04-15	-	dawkins-skill	56.8	61	keep	检查点设计	补5步分析流程S1-S5+4个检查点CP1-CP4，2→8分	dry_run
+2026-04-15	-	dawkins-skill	61	67	keep	工作流清晰度	步骤表格化，每步明确输入/输出/动作，3→7分	dry_run
+2026-04-15	-	dawkins-skill	67	70	keep	边界条件覆盖	补6个边界异常场景及处理方式，5→8分	dry_run
+2026-04-15	-	dawkins-skill	70	72	stop	资源整合度	补5模型对应7核心著作表+3本延伸阅读，4→8分、改进2.0<3停止	dry_run
+2026-04-15	-	drucker-skill	-	63.7	baseline	-	初始评估：检查点2分最低、工作流5分、边界6分	dry_run
+2026-04-15	-	drucker-skill	63.7	67.9	keep	检查点设计	补S1-S5步骤流程表+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15	-	drucker-skill	67.9	72.4	keep	工作流清晰度	补场景路由表+4个场景(A/B/C/D)各自5步流程含输入/输出，5→8分	dry_run
+2026-04-15	-	drucker-skill	72.4	74.4	stop	边界条件覆盖	补7个异常场景fallback路径表格+原则优先级，6→8分、改进2.0<3停止	dry_run
+2026-04-15	-	duanyongping-skill	-	67.2	baseline	-	初始评估：检查点3分最低、工作流6分、边界6分、资源4分	dry_run
+2026-04-15	-	duanyongping-skill	67.2	70.7	keep	检查点设计	补CP1-CP4四个检查点（场景分类/投资警示/复杂问题分步/适用性），3→8分	dry_run
+2026-04-15	-	duanyongping-skill	70.7	75.2	keep	工作流清晰度	补5步标准工作流（识别→检查点→匹配模型→构建→收束）+输入/输出定义+场景映射表，6→9分	dry_run
+2026-04-15	-	duanyongping-skill	75.2	78.2	keep	边界条件覆盖	补7个边界场景表格（具体推荐/专业领域/信息不足/市场预测/观点冲突/模型矛盾/情绪处理），6→9分	dry_run
+2026-04-15	-	duanyongping-skill	78.2	81.2	keep	整体架构	删冗余"典型话题与观点"、合并"互动原则"到"语言风格"、加结构导航，7→9分	dry_run
+2026-04-15	-	duanyongping-skill	81.2	82.8	stop	Frontmatter质量	补中英文触发词到description、扩展覆盖范围说明，7→9分、改进1.6<3停止	dry_run
+2026-04-15	-	diamond-skill	-	52.5	baseline	-	初始评估：检查点2分最低、工作流3分、资源3分	dry_run
+2026-04-15	-	diamond-skill	52.5	56.7	keep	检查点设计	补CP1-CP5五个检查点（框架确认/投资警示/跨文明比较/长度控制/规范性判断），2→8分	dry_run
+2026-04-15	-	diamond-skill	56.7	64.2	keep	工作流清晰度	补S1-S8标准工作流表格（识别→检查点→选框架→比较→因果→检查点→响应→校验），3→8分	dry_run
+2026-04-15	-	diamond-skill	64.2	67.2	keep	边界条件覆盖	补6个边界场景表格（超范畴/信息不足/框架矛盾/规范性/争议性/短期预测），5→8分	dry_run
+2026-04-15	-	diamond-skill	67.2	72.2	keep	实测表现	补3个响应示例（崩溃框架/地理决定论/超出范畴降级），6→8分	dry_run
+2026-04-15	-	diamond-skill	72.2	75.2	keep	指令具体性	补输出结构模板+长度参数+比较案例数+因果链深度+语言风格参数，6→8分	dry_run
+2026-04-15	-	diamond-skill	75.2	77.7	stop	资源整合度	补5模型对应5核心著作表+3本延伸阅读，3→8分、改进2.5<3停止	dry_run
+2026-04-15	-	hayek-skill	-	64.7	baseline	-	初始评估：检查点2分最低、工作流6分、边界6分	dry_run
+2026-04-15	-	hayek-skill	64.7	68.9	keep	检查点设计	补S1-S5流程表+场景映射+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15	-	hayek-skill	68.9	70.9	stop	边界条件覆盖	补7个异常场景fallback路径表格，6→8分、改进2.0<3停止	dry_run
+2026-04-15	-	grahamben-skill	-	63.4	baseline	-	初始评估：检查点3分最低、边界5分、工作流6分、资源5分	dry_run
+2026-04-15	-	grahamben-skill	63.4	66.9	keep	检查点设计	补CP1-CP5五个检查点（场景路由/投资警示/分步分析/适用性/降级），3→8分	dry_run
+2026-04-15	-	grahamben-skill	66.9	69.9	keep	边界条件覆盖	补7个边界场景表格（具体推荐/非标品种/信息不足/非美市场/框架冲突/极端环境/短期收益），5→8分	dry_run
+2026-04-15	-	grahamben-skill	69.9	71.4	keep	资源整合度	补资源路径表格+research.md要点索引，5→8分、改进1.5<3但继续	dry_run
+2026-04-15	-	grahamben-skill	71.4	74.4	keep	工作流清晰度	补5步标准工作流S1-S5表格+3个场景输入/输出定义+A1-A5编号，6→8分	dry_run
+2026-04-15	-	grahamben-skill	74.4	76.0	stop	Frontmatter质量	补英文触发词到description+扩展tags，6→8分、改进1.6<3停止	dry_run
+2026-04-15	-	feynman-skill	-	76.6	baseline	-	初始评估：检查点5分最低、实测7分、边界7分	dry_run
+2026-04-15	-	feynman-skill	76.6	78.7	keep	检查点设计	补CP1适用性检查+CP2复杂度评估+术语自检+CP3知识边界+CP4回答收束，5→8分	dry_run
+2026-04-15	-	feynman-skill	78.7	80.7	keep	边界条件覆盖	补6个边界场景fallback表格（超范畴/信息不足/模型冲突/简化过度/用户要答案/争议话题），7→9分	dry_run
+2026-04-15	-	feynman-skill	80.7	85.7	keep	实测表现	补概念简化示例（熵）+超出范畴降级示例（投资），7→9分	dry_run
+2026-04-15	-	feynman-skill	85.7	87.2	stop	工作流清晰度	补4步输出结构模板+Step4风格校验自检清单，8→9分、改进1.5<3停止	dry_run
+2026-04-15	-	harari-skill	-	57.2	baseline	-	初始评估：检查点2分最低、工作流3分、边界5分、资源6分	dry_run
+2026-04-15	-	harari-skill	57.2	64.4	keep	检查点设计	补CP1-CP4四个检查点（场景分类/敏感话题/虚无主义校验/长度控制）+S1-S7流程，2→8分	dry_run
+2026-04-15	-	harari-skill	64.4	68.9	keep	工作流清晰度	补8类场景路由表+输入输出规范+3级长度参数，5→8分	dry_run
+2026-04-15	-	harari-skill	68.9	71.9	keep	边界条件覆盖	补7个边界场景fallback表格+原则优先级，5→8分	dry_run
+2026-04-15	-	harari-skill	71.9	73.4	stop	资源整合度	补核心著作对照表+延伸阅读+references路径引用，6→9分、改进1.5<3停止	dry_run
+2026-04-15	-	huangzheng-skill	-	66.3	baseline	-	初始评估：D1=5 D2=6 D3=6 D4=4 D5=8 D6=6 D7=8 D8=7	dry_run
+2026-04-15	-	huangzheng-skill	66.3	73.8	keep	D4检查点	添加3个显式检查点+兜底规则(信息不足/认知边界/沉默区)	dry_run
+2026-04-15	-	huangzheng-skill	73.8	76.2	keep	D1+D3+D2	Frontmatter补version/triggers/tags;边界补输入输出约束;工作流补问题分类路由表	dry_run
+2026-04-15	-	huangzheng-skill	76.2	79.3	stop	D6资源整合	补交叉验证源和可查证渠道，改进<3分停止	dry_run
+2026-04-15	-	hoffman-skill	-	67.9	baseline	-	初始评估：检查点4分最低、工作流6分、边界7分	dry_run
+2026-04-15	-	hoffman-skill	67.9	70.7	keep	检查点设计	补S1-S3步骤+CP1-CP4四个检查点（场景分类/复杂度/网络思维/边界长度），4→8分	dry_run
+2026-04-15	-	hoffman-skill	70.7	73.7	keep	工作流清晰度	补场景路由表+输入输出定义+参考资源列+复杂度3级+回退路径，6→8分	dry_run
+2026-04-15	-	hoffman-skill	73.7	75.7	stop	边界条件覆盖	补8个边界场景表格（识别信号+降级处理）+优先级排序，7→9分、改进2.0<3停止	dry_run
+2026-04-15	-	huangrenxun-skill	-	63.9	baseline	-	初始评估：检查点3分最低、工作流6分、边界7分	dry_run
+2026-04-15	-	huangrenxun-skill	63.9	66.7	keep	检查点设计	补CP1-CP4四个检查点（适用性/信息边界/复杂分步/收束），3→7分	dry_run
+2026-04-15	-	huangrenxun-skill	66.7	69.7	keep	工作流清晰度	补场景路由表A-E+标准流程S1-S7表格含输入/输出，6→8分	dry_run
+2026-04-15	-	huangrenxun-skill	69.7	71.7	stop	边界条件覆盖	补6个边界场景表格（超范畴/信息不足/客观评测/框架冲突/投资建议/幸存者偏差），7→9分、改进2.0<3停止	dry_run
+2026-04-15	-	horowitz-skill	-	72.1	baseline	-	初始评估：检查点4分最低、工作流7分、边界7分、资源6分	dry_run
+2026-04-15	-	horowitz-skill	72.1	74.9	keep	检查点设计	补场景路由表A-F+CP1-CP4四个检查点+适用性检查+复杂度评估+回答收束，4→8分	dry_run
+2026-04-15	-	horowitz-skill	74.9	76.9	keep	边界条件覆盖	改"诚实边界"为7行边界场景表格+原则优先级，7→9分	dry_run
+2026-04-15	-	horowitz-skill	76.9	77.9	keep	资源整合度	补著作-模型对应表+延伸阅读+信息源重构，6→8分	dry_run
+2026-04-15	-	horowitz-skill	77.9	79.5	keep	Frontmatter质量	补中英文触发词到description+聚焦范围说明，6→8分	dry_run
+2026-04-15	-	horowitz-skill	79.5	82.5	keep	工作流清晰度	改3步为S1-S3表格化（输入/输出/动作/CP），7→9分	dry_run
+2026-04-15	-	horowitz-skill	82.5	84.0	stop	指令具体性	6条启发式各增加"不适用"条件，8→9分、改进1.5<3停止	dry_run
+2026-04-15	-	leijun-skill	-	64.4	baseline	-	初始评估：D1=6 D2=6 D3=5 D4=3 D5=8 D6=7 D7=7 D8=7	dry_run
+2026-04-15	-	leijun-skill	64.4	67.9	keep	检查点设计	补场景路由A-F表+CP1-CP4四个检查点+6个边界场景表格，3→8分	dry_run
+2026-04-15	-	leijun-skill	67.9	72.9	keep	工作流清晰度	改回答框架为S1-S5标准工作流表格+场景构建要点，6→8分	dry_run
+2026-04-15	-	leijun-skill	72.9	74.5	stop	Frontmatter质量	补中英文触发词+扩展tags+version升级，6→8分、改进1.6<3停止	dry_run
+2026-04-15	-	kevinkelly-skill	-	56.2	baseline	-	初始评估：D4=2最低、D2=5、D3=5、D8=5	dry_run
+2026-04-15	-	kevinkelly-skill	56.2	64.9	keep	检查点+工作流	补S1-S5流程表+CP1-CP4检查点+场景路由表A-F，D4:2→8、D2:5→8	dry_run
+2026-04-15	-	kevinkelly-skill	64.9	67.9	keep	边界条件覆盖	补7个边界场景表格+原则优先级，D3:5→8	dry_run
+2026-04-15	-	kevinkelly-skill	67.9	75.4	keep	实测表现	补3个响应示例（AI趋势/独立设计师/超出范围降级），D8:5→8	dry_run
+2026-04-15	-	kevinkelly-skill	75.4	76.9	stop	资源整合度	补著作-模型对应表+references路径引用，D6:5→8、改进1.5<3停止	dry_run
+2026-04-15	-	keynes-skill	-	66.4	baseline	-	初始评估：D1=5 D2=6 D3=6 D4=2 D5=8 D6=4 D7=8 D8=8	dry_run
+2026-04-15	-	keynes-skill	66.4	70.6	keep	D4检查点	补场景路由表A-E+S1-S7标准流程+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15	-	keynes-skill	70.6	75.1	keep	D2工作流	危机方法论表格化为D1-D5步骤+输入输出定义，6→9分	dry_run
+2026-04-15	-	keynes-skill	75.1	80.1	keep	D8实测	补2个示例（超出范畴降级-技术壁垒、框架冲突-凯恩斯vs哈耶克），8→10分	dry_run
+2026-04-15	-	keynes-skill	80.1	83.1	keep	D3边界条件	补6个异常场景fallback表格+5条原则优先级，6→9分	dry_run
+2026-04-15	-	keynes-skill	83.1	85.5	stop	D1 Frontmatter	补中英文触发词+扩展tags+triggers字段+覆盖范围说明，5→8分、改进2.4<3停止	dry_run
+2026-04-15T21:00	-	kahneman-skill	-	60.7	baseline	-	初始评估：D1=6 D2=3 D3=6 D4=2 D5=8 D6=5 D7=8 D8=7	dry_run
+2026-04-15T21:02	-	kahneman-skill	60.7	64.9	keep	D4检查点设计	补S1-S5标准流程表+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15T21:04	-	kahneman-skill	64.9	72.4	keep	D2工作流清晰度	补6类场景路由表A-F+编号子场景+输入输出定义，3→8分	dry_run
+2026-04-15T21:06	-	kahneman-skill	72.4	74.4	keep	D3边界条件覆盖	补7个异常场景处理表（投资建议/专业判断/情绪困扰/信息不足/用户反驳/框架冲突/多轮追问），6→8分	dry_run
+2026-04-15T21:08	-	kahneman-skill	74.4	79.4	keep	D8实测表现	补3个响应示例（投资决策/风险评估/超出范畴降级），7→9分	dry_run
+2026-04-15T21:10	-	kahneman-skill	79.4	81.0	stop	D1 Frontmatter	补中英文触发词+适用场景+能力说明到description，6→8分、改进1.6<3停止	dry_run
+2026-04-15	-	lynch-skill	-	56.9	baseline	-	初始评估：D1=5 D2=5 D3=6 D4=2 D5=8 D6=3 D7=8 D8=5	dry_run
+2026-04-15	-	lynch-skill	56.9	61.1	keep	D4检查点设计	补场景路由表A-F+S1-S5标准流程+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15	-	lynch-skill	61.1	65.6	keep	D2工作流清晰度	改4个应用场景为表格化场景A-D+步骤编号+输入/输出定义，5→8分	dry_run
+2026-04-15	-	lynch-skill	65.6	67.6	keep	D3边界条件覆盖	补7个边界场景表格+降级策略+原则优先级，6→8分	dry_run
+2026-04-15	-	lynch-skill	67.6	75.1	keep	D8实测表现	补3个响应示例（生活发现/持仓评估/超出范畴降级），5→8分	dry_run
+2026-04-15	-	lynch-skill	75.1	77.1	keep	D6资源整合度	补模型-著作对应表+延伸阅读，3→7分	dry_run
+2026-04-15	-	lynch-skill	77.1	79.5	stop	D1 Frontmatter	补中英文触发词+适用/不适用场景+扩展tags+version升级，5→8分、改进2.4<3停止	dry_run
+2026-04-15	-	pggraham-skill	-	56.4	baseline	-	初始评估：D1=5 D2=5 D3=5 D4=2 D5=7 D6=5 D7=7 D8=6	dry_run
+2026-04-15	-	pggraham-skill	56.4	61.3	keep	D4检查点设计	补S1-S5标准工作流表+场景路由A-F表+CP1-CP5五个检查点，2→8分	dry_run
+2026-04-15	-	pggraham-skill	61.3	64.3	keep	D3边界条件覆盖	补7个边界场景表格（超范畴/投资建议/信息不足/框架冲突/情绪/成功学/非技术），5→8分	dry_run
+2026-04-15	-	pggraham-skill	64.3	68.8	keep	D2工作流清晰度	补6场景输入/输出定义表+长度建议+C场景标注，5→8分	dry_run
+2026-04-15	-	pggraham-skill	68.8	70.3	keep	D6资源整合度	补参考资源表格（7框架-7著作对应）+references路径引用+示例对话引用，5→8分	dry_run
+2026-04-15	-	pggraham-skill	70.3	72.7	keep	D1 Frontmatter质量	补version升级+中英文触发词+triggers字段+扩展tags，5→8分	dry_run
+2026-04-15	-	pggraham-skill	72.7	77.7	keep	D8实测表现	补2个响应示例（创业想法评估A场景+超出范畴降级），6→8分	dry_run
+2026-04-15	-	pggraham-skill	77.7	80.7	keep	D5指令具体性	补6条启发式规则表格含适用/不适用条件，7→9分	dry_run
+2026-04-15	-	pggraham-skill	80.7	82.2	stop	D7整体架构	补结构导航+段落层级优化，7→8分、改进1.5<3停止	dry_run
+2026-04-15	-	pinker-skill	-	55.2	baseline	-	初始评估：D1=6 D2=3 D3=5 D4=2 D5=8 D6=4 D7=7 D8=6	dry_run
+2026-04-15	-	pinker-skill	55.2	63.9	keep	D4检查点设计	补S1-S5标准流程表+场景路由A-F+CP1-CP4四个检查点，2→8分	D2也提升3→6	dry_run
+2026-04-15	-	pinker-skill	63.9	66.9	keep	D3边界条件覆盖	补7个边界场景表格+4条原则优先级，5→8分	dry_run
+2026-04-15	-	pinker-skill	66.9	71.9	keep	D8实测表现	补3个响应示例表格（趋势判断/人性分析/超范畴降级），6→8分	dry_run
+2026-04-15	-	pinker-skill	71.9	75.0	keep	D1+D6	Frontmatter补英文触发词+核心著作对照表，D1:6→8、D6:4→7	dry_run
+2026-04-15	-	pinker-skill	75.0	75.0	stop	D2工作流	文件已达150%上限无空间改进、改进0.0<3停止	dry_run
+2026-04-15	-	schumpeter-skill	-	59.7	baseline	-	初始评估：D1=6 D2=6 D3=6 D4=2 D5=8 D6=4 D7=8 D8=5	dry_run
+2026-04-15	-	schumpeter-skill	59.7	63.9	keep	D4检查点设计	补场景路由A-F表+S1-S5标准流程+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15	-	schumpeter-skill	63.9	66.9	keep	D3边界条件覆盖	补7个异常场景fallback表格+4条原则优先级，6→9分	dry_run
+2026-04-15	-	schumpeter-skill	66.9	74.4	keep	D8实测表现	补3个响应示例（行业变革A场景/大企业困境C场景/超出范畴F场景降级），5→8分	dry_run
+2026-04-15	-	schumpeter-skill	74.4	76.4	keep	D6资源整合度	补著作-模型对应表+延伸阅读重构，4→8分	dry_run
+2026-04-15	-	schumpeter-skill	76.4	78.0	stop	D1 Frontmatter	补中英文触发词+triggers字段+扩展tags+适用/不适用场景+version升级，6→8分、改进1.6<3停止	dry_run
+2026-04-15T22:00	-	ridley-skill	-	61.7	baseline	D4=2最低、D8=5、D6=3	初始评估：D1=6 D2=5 D3=6 D4=2 D5=8 D6=3 D7=8 D8=5	dry_run
+2026-04-15T22:03	-	ridley-skill	61.7	66.4	keep	D4检查点设计	补场景路由A-F表+S1-S7流程+CP1-CP4四个检查点，2→8分	dry_run
+2026-04-15T22:06	-	ridley-skill	66.4	68.4	keep	D6资源整合度	补5模型-5核心著作对照表+3本延伸阅读+references路径引用，3→7分	dry_run
+2026-04-15T22:09	-	ridley-skill	68.4	75.9	keep	D8实测表现	补3个响应示例（AI监管A场景/全球化退潮B场景/超范畴降级），5→8分	dry_run
+2026-04-15T22:12	-	ridley-skill	75.9	77.9	keep	D3边界条件覆盖	补7个边界场景表格（具体推荐/微观运营/情感伦理/信息不足/框架冲突/短期预测/学术争议），6→8分	dry_run
+2026-04-15T22:15	-	ridley-skill	77.9	79.5	stop	D1 Frontmatter质量	补version/tags/triggers字段+中英文触发词+适用/不适用场景说明，6→8分、改进1.6<3停止	dry_run
+2026-04-15	-	shiller-skill	-	58.7	baseline	-	初始评估：D1=6 D2=4 D3=5 D4=2 D5=8 D6=5 D7=8 D8=6	dry_run
+2026-04-15	-	shiller-skill	58.7	67.4	keep	D4检查点设计	补场景路由A-E表+S1-S7步骤流程+CP1-CP4四个检查点，2→8分、D2:4→7	dry_run
+2026-04-15	-	shiller-skill	67.4	70.4	keep	D3边界条件覆盖	补7个边界场景表格+4条原则优先级，5→8分	dry_run
+2026-04-15	-	shiller-skill	70.4	75.4	keep	D8实测表现	补3个响应示例（A估值判断/B叙事分析/E超出范畴降级），6→8分	dry_run
+2026-04-15	-	shiller-skill	75.4	76.9	keep	D6资源整合度	补5模型-5核心著作对应表+延伸阅读+数据源，5→8分	dry_run
+2026-04-15	-	shiller-skill	76.9	80.0	keep	D1 Frontmatter+精简	补version/triggers/tags字段+中英文触发词+适用/不适用说明，D1:6→8、D5:8→9、精简至150%以内	dry_run
+2026-04-15	-	shiller-skill	80.0	81.5	stop	D2工作流清晰度	补长度建议+输出规范到步骤流程表，D2:7→8、改进1.5<3停止	dry_run
+2026-04-15T20:40	-	soros-skill	60.9	64.5	keep	检查点设计	添加执行流程与检查点	dry_run
+2026-04-15T20:40	-	spiegelhalter-perspective	50.2	71.7	keep	检查点+边界+输出模板	3轮全保留	dry_run
+2026-04-15T20:40	-	sunzi-skill	69.55	78.35	keep	检查点+异常处理	2轮保留1轮回滚	dry_run
+2026-04-15T21:05	-	taleb-perspective	47.4	66.4	keep	检查点+边界+输出模板	3轮全保留	dry_run
+2026-04-15T21:05	-	thaler-perspective	28.8	52.2	keep	工作流+身份修正	修复泰勒身份错误、添加4类工作流	dry_run
+2026-04-15T21:20	-	thiel-skill	60.8	77.8	keep	检查点+资源+边界	3轮全保留	dry_run
+2026-04-15T21:25	-	soros-skill	64.5	76.6	keep	边界+frontmatter+工作流	二次迭代3轮全保留	dry_run
+2026-04-15T21:35	-	taleb-perspective	66.4	79.3	keep	frontmatter+资源+架构	二次迭代3轮全保留	dry_run
+2026-04-15T21:45	-	thaler-skill	53.2	75.7	keep	工作流+降级策略	2轮保留1轮回滚	dry_run
+2026-04-15T22:00	-	welch-skill	63.4	83.2	keep	检查点+工作流+架构+资源	3轮全保留	dry_run
+2026-04-15T22:15	-	zhangyiming-skill	58.4	75.2	keep	检查点+输出模板	2轮保留1轮回滚	dry_run
+2026-04-15T20:53	re-opt-round2	spiegelhalter-perspective	71.7	83.1	keep	D1+D5+D6+D8	Frontmatter升级+资源具体化+输出示例+frontmatter优化	dry_run
+2026-04-15T20:53	re-opt-round2	thaler-perspective	52.2	64.3	keep	D3+D4+D5	输出模板+边界处理+检查点	dry_run
+2026-04-15T21:00	re-opt-v3	thaler-perspective	64.3	75.6	keep	D5+D6+D7	移除调研流程+合并章节+添加学术引用	dry_run
+2026-04-15T21:05	re-opt-round2	bogle-skill	69.2	81.0	keep	D2+D3	工作流重构+边界条件结构化	dry_run
+2026-04-15T21:10	re-opt-round2	hayek-skill	68.9	79.3	keep	D2+D8	工作流细化+演示分析	dry_run
+2026-04-15T21:15	re-opt-round2	huangrenxun-skill	69.7	76.7	keep	D1+D5+D7	frontmatter触发词+输出模板+去冗余	dry_run
+2026-04-15T21:20	re-opt-round2	dawkins-skill	70.0	80.6	keep	D5+D8	领域映射表+输出模板+示例	dry_run
+2026-04-15T21:30	re-opt-round2	dalio-skill	71.0	80.8	keep	D5+D7+D2	输出模板+去冗余+关键词场景映射	dry_run
+2026-04-15T21:35	re-opt-round2	harari-skill	71.9	78.5	keep	D7+D5	去冗余元章节+结构化输出模板	dry_run
+2026-04-15T21:40	re-opt-round2	drucker-skill	74.4	77.4	keep	D1+D5+D7+D6	frontmatter升级+输出模板+领域路由+表达DNA+学术引用	dry_run
+2026-04-15T21:45	re-opt-round2	leijun-skill	74.5	78.0	keep	D1+D7+D8+D6	frontmatter升级+身份卡+表达DNA+响应示例+学术引用	dry_run
+2026-04-15T22:30	indep-eval	ariely-skill	75.0	56.0	baseline	独立评估	自评vs独立评差距19分：D4=4 D6=3 D8=5为最大短板	dry_run
+2026-04-15T22:45	indep-eval	pinker-skill	75.0	75.0	baseline	独立评估	自评与独立评一致；D6=3最弱（空引用目录）	dry_run
+2026-04-15T22:50	indep-re-eval	ariely-skill	56.0	73.0	post-modify	独立重评	修改后+17分，但仍差2分：缺3个核心模型+空引用目录
+2026-04-15T23:00	indep-fix	ariely-skill	73.0	76.8	post-fix	最终确认	补3核心模型+完整引用，D6:2→8，PASS
+2026-04-15T23:10	indep-re-eval	pinker-skill	75.0	75.0	post-modify	修改后确认	D6=3仍最弱（空引用目录），但总分75 PASS
+2026-04-15T23:10	indep-eval	bezos-skill	75.1	83.3	baseline	独立评估	自评低估8分！D5=9 D6=9 D2=9，无需修改
+2026-04-15T23:20	indep-eval	zhangyiming-skill	75.2	75.0	baseline	独立评估	自评准确；量化模板粗糙+缺教育领域+敏感话题处理
+2026-04-15T23:30	indep-eval	thaler-perspective	75.6	70.8	baseline	独立评估	自评偏高4.8分：重复skill未整合+空references+检查点不全
+2026-04-15T23:50	indep-eval	thaler-skill	75.7	53.0	baseline	独立评估	自评偏高22.7分！D6=3零引用、D4=5全软检查、D7=5与thaler-perspective冗余冲突、D8=5理论查询卡流程
+2026-04-15T22:24	indep-eval	hoffman-skill	75.7	75.1	baseline	独立评估	D4=6缺量化标准、D6=5仅列文献无链接，总分75.1勉强PASS
+2026-04-15T22:26	indep-fix	thaler-skill	53.0	-	post-modify	独立修改	修复5个CRITICAL：name冲突、零引用→补参考文献表、单路径→3分支路由、全软检查→硬化CP、降级引用不可达→替换为实际skill名
+2026-04-15T22:30	indep-re-eval	thaler-perspective	70.8	80.3	post-fix	独立重评	修改后大幅提升：D5=9推理步骤、D7=9模块化、D2=8三步工作流，PASS
+2026-04-15T22:35	indep-re-eval	thaler-skill	53.0	75.5	post-fix	独立重评	修复5个CRITICAL后75.5 PASS；D4=5检查点编号混乱仍是最弱项
+2026-04-15T23:03	indep-eval	altman-skill	79.0	67.6	baseline	独立评估	自评偏高11.4分！D4=5检查点无通过标准、D2缺失败路径、D3边界触发粒度不足
+2026-04-15T23:03	indep-eval	diamond-skill	77.7	65.0	baseline	独立评估	自评偏高12.7分！D6=5空references、D7=6响应示例不完整、D8=6组织级灰色地带未覆盖
+2026-04-15T23:15	indep-eval	drucker-skill	77.4	72.3	baseline	独立评估	自评偏高5.1分：D4=6检查点无闭环、D2缺场景-模板映射决策树、D8路由歧义	dry_run
+2026-04-15T23:40	indep-fix	drucker-skill	72.3	-	post-modify	独立修改	修复5个CRITICAL：CP强制输出格式+S5回验、路由表+模板映射、路由仲裁、model_compat修正、精简冗余
+2026-04-15T23:50	indep-re-eval	drucker-skill	72.3	86.3	post-fix	独立重评	修改后+14分！D2=9 D3=9 D5=9 D7=9，PASS
+2026-04-15T23:15	indep-fix	altman-skill	67.6	-	post-modify	独立修改	修复4个CRITICAL：CP1/CP2中间检查点、二元通过标准、失败路径、边界优先级
+2026-04-15T23:25	indep-re-eval	altman-skill	67.6	83.3	post-fix	独立重评	修改后+15.7分！D2=9 D7=9 D8=8，PASS
+2026-04-15T23:15	indep-fix	diamond-skill	65.0	-	post-modify	独立修改	修复5个CRITICAL：学术引用完整化、响应示例结构化、工作流失败路径、内在矛盾权衡原则、frontmatter规范化
+2026-04-15T23:30	indep-re-eval	diamond-skill	65.0	83.8	post-fix	独立重评	修改后+18.8分！D5=10 D8=8 D2=9，PASS
+2026-04-15T23:15	-	huangrenxun-skill	76.7	-	sonnet-stuck	sonnet死循环	重复"我将严格评估"+Read死循环，需用默认模型重试
+2026-04-15T23:55	indep-eval	huangrenxun-skill	76.7	83.3	baseline	独立评估	D2=9 D5=9 D7=9 D8=8，自评低估6.6分，PASS
+2026-04-16T00:00	indep-eval	soros-skill	76.6	85.3	baseline	独立评估	D2=9 D3=9 D5=9 D6=9 D7=9，自评低估8.7分，PASS
+2026-04-16T00:05	indep-eval	grahamben-skill	76.0	81.3	baseline	独立评估	D2=9 D5=9 D3=8，自评低估5.3分，PASS
+2026-04-16T00:05	indep-eval	buffett-perspective	75.0	87.8	baseline	独立评估	D5=10满分！D2=9 D3=9 D7=9，自评低估12.8分，PASS
+2026-04-16T00:15	indep-eval	bogle-skill	81.0	85.0	baseline	独立评估	D2=9 D3=9 D5=9 D6=9，自评低估4分，PASS
+2026-04-16T00:25	indep-eval	dalio-skill	80.8	82.2	baseline	独立评估	D3=9 D6=9 D7=9，自评低估1.4分，PASS
+2026-04-16T00:25	indep-eval	dawkins-skill	80.6	75.0	baseline	独立评估	D6=4空references目录严重拖分，踩线PASS
+2026-04-16T00:35	indep-eval	harari-skill	78.5	77.5	baseline	独立评估	D5=9指令具体性突出，D8=7示例覆盖不足，PASS
+2026-04-16T00:40	indep-eval	feynman-skill	75.0	86.3	baseline	独立评估	D1=9 D2=9 D3=9 D5=9 D7=9，自评低估11.3分，PASS
+2026-04-16T00:45	indep-eval	hayek-skill	79.3	77.0	baseline	独立评估	D3=9边界条件优秀，D8=7输出偏机械，踩线PASS
+2026-04-15T23:15	-	kevinkelly-skill	76.9	-	sonnet-stuck	sonnet死循环	同上，需用默认模型重试
+2026-04-15T23:45	indep-eval	kevinkelly-skill	76.9	84.5	baseline	独立评估	D2=9 D5=9 D6=9，自评低估7.6分，PASS
+2026-04-16T00:50	indep-eval	horowitz-skill	-	85.0	baseline	独立评估	D2=9 D3=9 D5=9 D7=9，工作流成熟+边界全面，PASS
+2026-04-16T00:50	indep-eval	huangzheng-skill	-	77.8	baseline	独立评估	D3=9边界优秀，D8=7非典型场景偏弱，PASS
+2026-04-16T00:50	indep-eval	kahneman-skill	-	80.8	baseline	独立评估	D3=9 D6=9，速查表与框架重复可精简，PASS
+2026-04-16T01:00	indep-eval	keynes-skill	-	78.3	baseline	独立评估	D1=9 D3=9 D6=9，缺输出模板是D5主要短板，PASS
+2026-04-16T01:00	indep-eval	leijun-skill	-	78.1	baseline	独立评估	D1=9 D3=8 D8=8，工作流步骤间流转条件不明确，PASS
+2026-04-16T01:00	indep-eval	lynch-skill	-	82.3	baseline	独立评估	D1=9 D3=9 D6=9，大师对比段重复，PASS
+2026-04-16T01:10	indep-eval	pggraham-skill	-	79.0	baseline	独立评估	D6=9 D2=8 D3=8，522行偏长+框架与方法论重叠，PASS
+2026-04-16T01:10	indep-eval	ridley-skill	-	84.8	baseline	独立评估	D1=9 D2=9 D5=9 D7=9，references目录空，PASS
+2026-04-16T01:10	indep-eval	schumpeter-skill	-	88.8	baseline	独立评估	D2=9 D3=9 D5=9 D7=9 D8=9，边界处理远超同类，PASS
+2026-04-16T01:20	indep-eval	shiller-skill	-	74.5	baseline	独立评估	D6=3空目录+D8=7缺CAPE参数和完整示例，FAIL需修改
+2026-04-16T01:20	indep-eval	spiegelhalter-perspective	-	84.5	baseline	独立评估	D2=9 D3=9 D4=9 D5=9，六段输出结构是亮点，PASS
+2026-04-16T01:20	indep-eval	sunzi-skill	-	83.9	baseline	独立评估	D2=9 D3=9 D4=9 D7=9，Agentic三步工作流清晰，PASS
+2026-04-16T01:25	modify	shiller-skill	74.5	-	modify	D6删除空引用+D5补S4子步骤+D4补用户确认+D8补CAPE表和完整示例
+2026-04-16T01:30	indep-eval	duanyongping-skill	-	77.3	baseline	独立评估	D1=9 D3=9，D6=4 research.md不存在，PASS
+2026-04-16T01:30	indep-eval	taleb-perspective	-	74.3	baseline	独立评估	D7=7冗余+D6=6无额外资源+D8=7缺中文搜索策略，FAIL需修改
+2026-04-16T01:40	indep-eval	thiel-skill	-	79.7	baseline	独立评估	D3=9 D4=8 D8=8，D1缺触发条件+D6未打通资源文件，PASS
+2026-04-16T01:35	re-eval	shiller-skill	74.5	78.8	keep	复评通过	D4+1.5用户确认+D5+2.5子步骤+D8+2.5CAPE表和示例，修改有效PASS
+2026-04-16T01:45	modify	taleb-perspective	74.3	-	modify	D7去重25行+D8补中文搜索/降级分析/清emoji+D4补跳过条件
+2026-04-16T01:50	indep-eval	welch-skill	-	73.7	baseline	独立评估	D1=6 description过短+D6=5资源未引用+D8=7偏原则性缺工具，FAIL需修改
+2026-04-16T01:55	re-eval	taleb-perspective	74.3	76.0	keep	复评通过	D7去重8.5+D8本地化8.0+D4跳过条件7.5，修改有效PASS
+2026-04-16T02:00	modify	welch-skill	73.7	-	modify	D1扩展description+D2全局路由+D6引用资源+D8量化工具和输出规范
+2026-04-16T02:10	re-eval	welch-skill	73.7	83.3	keep	复评通过	D1=8 D2=8.5 D4=9 D5=8.5，四项修改全部有效PASS
