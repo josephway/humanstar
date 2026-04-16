@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "humanstar",
+  "description": "Distilled human thinking models — 45 expert perspectives as Claude Code Skills",
+  "owner": {
+    "name": "josephway",
+    "url": "https://github.com/josephway"
+  },
+  "plugins": [
+    {
+      "name": "humanstar",
+      "source": "./humanstar",
+      "description": "45 distilled expert thinking models — investment, leadership, psychology, systems thinking, and more. Each expert comes with mental models, decision heuristics, and actionable workflows. Plus nuwa (skill creator) and darwin (skill optimizer)."
+    }
+  ]
+}

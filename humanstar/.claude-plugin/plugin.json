@@ -1,0 +1,11 @@
+{
+  "name": "humanstar",
+  "version": "1.0.0",
+  "description": "45 distilled human thinking models as Claude Code Skills — from Buffett to Wang Yangming. Includes nuwa (skill creator) and darwin (skill optimizer).",
+  "author": {
+    "name": "josephway",
+    "url": "https://github.com/josephway"
+  },
+  "homepage": "https://github.com/josephway/humanstar",
+  "license": "MIT"
+}
